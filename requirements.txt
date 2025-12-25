@@ -1,0 +1,4 @@
+qrcode>=7.4
+python-barcode>=0.15
+pdf417gen>=0.7
+Pillow>=10.0
